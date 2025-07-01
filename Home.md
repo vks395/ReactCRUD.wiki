@@ -1,0 +1,2 @@
+Welcome to the ReactCRUD wiki!
+I focused on state management using useState, useEffect, Context API, and Redux Toolkit for scalable applications. I integrated APIs using Axios and Fetch, handled routing with React Router, and optimized performance with memoization techniques (React.memo, useMemo, useCallback).
